@@ -1,0 +1,26 @@
+{
+  "512": {
+    "prompt_tokens": 480,
+    "uncached_ttft_median_ms": 922.7863760002037,
+    "kv_cached_ttft_median_ms": 145.34053199986374,
+    "full_gen_median_ms": 3987.1731729999738,
+    "device": "Tesla T4",
+    "model_id": "Qwen/Qwen2.5-7B-Instruct (4-bit NF4)"
+  },
+  "2048": {
+    "prompt_tokens": 2016,
+    "uncached_ttft_median_ms": 3870.6568899997364,
+    "kv_cached_ttft_median_ms": 183.8139230003435,
+    "full_gen_median_ms": 6535.248563000096,
+    "device": "Tesla T4",
+    "model_id": "Qwen/Qwen2.5-7B-Instruct (4-bit NF4)"
+  },
+  "4096": {
+    "prompt_tokens": 4064,
+    "uncached_ttft_median_ms": 10162.915457499821,
+    "kv_cached_ttft_median_ms": 242.69591050006056,
+    "full_gen_median_ms": 12999.776026999825,
+    "device": "Tesla T4",
+    "model_id": "Qwen/Qwen2.5-7B-Instruct (4-bit NF4)"
+  }
+}

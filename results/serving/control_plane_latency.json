@@ -1,0 +1,20 @@
+{
+  "webarena": {
+    "gate_cpu_ms": 0.4354209995653946,
+    "retrieval_filter_median_ms": 0.12981349937035702,
+    "cross_encoder_fp16_gpu_ms": 8.709071499652055,
+    "total_control_plane_median_ms": 9.274305998587806
+  },
+  "agentbench": {
+    "gate_cpu_ms": 0.4180790001555579,
+    "retrieval_filter_median_ms": 0.11779849955928512,
+    "cross_encoder_fp16_gpu_ms": 8.831564999127295,
+    "total_control_plane_median_ms": 9.367442498842138
+  },
+  "swebench_lite": {
+    "gate_cpu_ms": 0.49999700058833696,
+    "retrieval_filter_median_ms": 0.03847049993055407,
+    "cross_encoder_fp16_gpu_ms": 8.572274499783816,
+    "total_control_plane_median_ms": 9.110742000302707
+  }
+}
