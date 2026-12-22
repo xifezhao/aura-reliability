@@ -1,0 +1,41 @@
+{
+  "webarena": {
+    "n_incoming": 798,
+    "n_train": 160,
+    "n_cal_test": 638,
+    "stable_rate_test": 0.9388714733542319,
+    "auroc": 0.7544625658148196,
+    "precision": 0.9709897610921502,
+    "recall": 0.9499165275459098,
+    "admission_rate": 0.9184952978056427,
+    "gamma_gate": 0.8799999999999999,
+    "median_cpu_latency_ms": 0.4354209995653946,
+    "reranker_auc": 0.7880533199195171
+  },
+  "agentbench": {
+    "n_incoming": 733,
+    "n_train": 147,
+    "n_cal_test": 586,
+    "stable_rate_test": 0.9300341296928327,
+    "auroc": 0.7720295368091297,
+    "precision": 0.9686346863468634,
+    "recall": 0.963302752293578,
+    "admission_rate": 0.9249146757679181,
+    "gamma_gate": 0.8599999999999999,
+    "median_cpu_latency_ms": 0.4180790001555579,
+    "reranker_auc": 0.7137707281903389
+  },
+  "swebench_lite": {
+    "n_incoming": 300,
+    "n_train": 60,
+    "n_cal_test": 240,
+    "stable_rate_test": 0.8916666666666667,
+    "auroc": 0.6763120057512582,
+    "precision": 0.9324324324324325,
+    "recall": 0.9672897196261683,
+    "admission_rate": 0.925,
+    "gamma_gate": 0.82,
+    "median_cpu_latency_ms": 0.49999700058833696,
+    "reranker_auc": 0.7438947368421053
+  }
+}
