@@ -1,0 +1,39 @@
+% Auto-generated from control_plane_latency.json, llm_ttft_long_context.json, and pareto_ttft.csv
+\begin{table}[t]
+\caption{Physical serving latency breakdown and certified speedup frontier on \texttt{Qwen/Qwen2.5-7B-Instruct} (4-bit NF4, NVIDIA Tesla~T4; auto-generated from \texttt{results/serving/} files: \texttt{control\_plane\_latency.json}, \texttt{llm\_ttft\_long\_context.json}, and \texttt{pareto\_ttft.csv}). Panel~A decomposes read-path control-plane latency and $2\mathrm{k}$-token break-even hit rate; Panel~B reports multi-turn context scaling across $512\text{--}4{,}096$ tokens for both Full-Plan and KV-Prefix reuse on WebArena (WA) and AgentBench (AB) at $\epsilon_{\mathrm{risk}} = 0.10$; Panel~C contrasts the $2{,}048$-token risk--latency--accuracy frontier across $\epsilon_{\mathrm{risk}} \in [0.02, 0.12]$ against uncertified GPTCache.}
+\label{tab:serving_breakdown}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{lccccccc}
+\toprule
+\multicolumn{8}{l}{\textbf{Panel A: Read-Path Control-Plane Median Latency Breakdown (ms) \& $2\mathrm{k}$-Token Break-Even}} \\
+\midrule
+\textbf{Benchmark} & \textbf{CPU Gate $g_{\psi}$} & \textbf{Ret.+Filter} & \textbf{FP16 CE $s_{\theta}$} & \textbf{Total CP} & \textbf{CE Share} & \textbf{2k CP Share} & \textbf{Break-Even} \\
+\midrule
+WebArena & 0.44 & 0.13 & 8.71 & \textbf{9.27\,ms} & 93.9\% & 0.24\% & 0.24\% \\
+AgentBench (DB/OS) & 0.42 & 0.12 & 8.83 & \textbf{9.37\,ms} & 94.3\% & 0.24\% & 0.24\% \\
+SWE-bench Lite & 0.50 & 0.04 & 8.57 & \textbf{9.11\,ms} & 94.1\% & 0.24\% & 0.24\% \\
+\midrule
+\multicolumn{8}{l}{\textbf{Panel B: Multi-Turn Context Scaling at $\epsilon_{\mathrm{risk}} = 0.10$ (Full-Plan / KV-Prefix Reuse Speedup)}} \\
+\midrule
+\textbf{Context} & \textbf{Uncached TTFT} & \textbf{KV TTFT} & \textbf{Full Gen} & \textbf{WA TTFT} & \textbf{WA E2E} & \textbf{AB TTFT} & \textbf{AB E2E} \\
+\midrule
+$512$\,tok & $922.8$\,ms & $145.3$\,ms & $3{,}987.2$\,ms & \textbf{3.54$\times$}{\tiny/2.52$\times$} & \textbf{3.64$\times$}{\tiny/1.16$\times$} & \textbf{2.13$\times$}{\tiny/1.80$\times$} & \textbf{2.17$\times$}{\tiny/1.11$\times$} \\
+$2{,}048$\,tok & $3{,}870.7$\,ms & $183.8$\,ms & $6{,}535.2$\,ms & \textbf{3.63$\times$}{\tiny/3.23$\times$} & \textbf{3.65$\times$}{\tiny/1.69$\times$} & \textbf{2.17$\times$}{\tiny/2.05$\times$} & \textbf{2.17$\times$}{\tiny/1.44$\times$} \\
+$4{,}096$\,tok & $10{,}162.9$\,ms & $242.7$\,ms & $12{,}999.8$\,ms & \textbf{3.65$\times$}{\tiny/3.44$\times$} & \textbf{3.66$\times$}{\tiny/2.24$\times$} & \textbf{2.17$\times$}{\tiny/2.11$\times$} & \textbf{2.17$\times$}{\tiny/1.70$\times$} \\
+\midrule
+\multicolumn{8}{l}{\textbf{Panel C: $2{,}048$-Token Certified Frontier ($\epsilon_{\mathrm{risk}}$ Sweep, Full-Plan) vs.\ Uncertified GPTCache}} \\
+\midrule
+\textbf{Operating Point} & \textbf{WA Hit\%} & \textbf{WA TTFT (Spd.)} & \textbf{WA Acc.\%} & \textbf{AB Hit\%} & \textbf{AB TTFT (Spd.)} & \textbf{AB Acc.\%} & \textbf{Cert.?} \\
+\midrule
+Uncached 7B LLM & 0.0 & $3{,}870.7$\,ms (1.00$\times$) & 99.53 & 0.0 & $3{,}870.7$\,ms (1.00$\times$) & 99.66 & Base \\
+Ours ($\epsilon_{\mathrm{risk}} = 0.02$, fail-closed) & 0.0 & $3{,}879.9$\,ms (1.00$\times$) & 99.54 & 0.0 & $3{,}880.0$\,ms (1.00$\times$) & 99.62 & \textbf{Yes} \\
+Ours ($\epsilon_{\mathrm{risk}} = 0.05$) & 11.8 & $3{,}421.8$\,ms (1.13$\times$) & 99.06 & 1.0 & $3{,}840.6$\,ms (1.01$\times$) & 99.56 & \textbf{Yes} \\
+Ours ($\epsilon_{\mathrm{risk}} = 0.08$) & 63.6 & $1{,}419.1$\,ms (2.73$\times$) & 96.05 & 24.3 & $2{,}937.6$\,ms (1.32$\times$) & 98.09 & \textbf{Yes} \\
+Ours ($\epsilon_{\mathrm{risk}} = 0.10$) & 72.7 & $1{,}064.9$\,ms (3.63$\times$) & 94.82 & 54.1 & $1{,}787.6$\,ms (2.17$\times$) & 95.59 & \textbf{Yes} \\
+Ours ($\epsilon_{\mathrm{risk}} = 0.12$) & 72.9 & $1{,}058.5$\,ms (3.66$\times$) & 94.76 & 74.8 & $984.9$\,ms (3.93$\times$) & 93.34 & \textbf{Yes} \\
+GPTCache ($\tau_{\mathrm{cos}} = 0.90$) & 86.4 & $528.0$\,ms (7.33$\times$) & 92.26 & 77.5 & $872.1$\,ms (4.44$\times$) & 91.74 & No \\
+\bottomrule
+\end{tabular}
+\end{table}

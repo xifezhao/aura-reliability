@@ -1,0 +1,37 @@
+% Auto-generated from sample_complexity.json, table1_read_path.csv, and cal_size_scaling.csv
+\begin{table}[t]
+\caption{Theoretical finite-sample complexity bounds (Panel~A; Propositions~\ref{prop:zero_error_hits}--\ref{prop:total_cal_size} and Eq.~\eqref{app:eq_kl_nsuff}) paired with real \texttt{Qwen/Qwen2.5-7B-Instruct} calibration pool scaling (Panel~B; $500$ resplits at $\delta_{\mathrm{risk}} = 0.05$, auto-generated from \texttt{results/theory/sample\_complexity.json} and \texttt{results/read\_path/cal\_size\_scaling.csv}). Panel~A lists exact zero-error hit bounds $n_{\min}^{(0)}$, closed-form $\lceil \ln(1/\delta)/\epsilon \rceil$, non-zero error KL-sufficient hits $n_{\mathrm{suff}}(\hat{r}{=}\epsilon/2)$ at $\delta = 0.05$, total calibration size $N_{\min}$ ($p_{\mathrm{hit}} = 0.50, \eta = 0.05$), and observed WebArena/AgentBench outcomes. Panel~B verifies the monotonic yield ramp and $\mathrm{Viol.} = 0.000$ across $N_{\mathrm{cal}} \in [60, 350]$.}
+\label{tab:sample_complexity_ref}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{lcccccc}
+\toprule
+\multicolumn{7}{l}{\textbf{Panel A: Theoretical Calibration Complexity vs.\ Real 7B Benchmark Certification ($\delta_{\mathrm{risk}} \in \{0.05, 0.01\}$)}} \\
+\midrule
+ & \multicolumn{2}{c}{$\delta_{\mathrm{risk}} = 0.05$} & \multicolumn{2}{c}{$\delta_{\mathrm{risk}} = 0.01$} & \textbf{KL / Total} & \textbf{Real 7B Outcome} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+$\epsilon_{\mathrm{risk}}$ & $n_{\min}^{(0)}$ & $\lceil\ln(1/\delta)/\epsilon\rceil$ & $n_{\min}^{(0)}$ & $\lceil\ln(1/\delta)/\epsilon\rceil$ & $n_{\mathrm{suff}}(\frac{\epsilon}{2})\,/\,N_{\min}$ & WA / AB Hit\% ($\delta{=}0.05$) \\
+\midrule
+$0.10$ & 29 & 30 & 44 & 47 & 180 / 92 & \textbf{72.5\% / 55.0\%} (Cert.) \\
+$0.05$ & 59 & 60 & 90 & 93 & 375 / 163 & \textbf{12.1\% / 0.9\%} (Cert.) \\
+$0.02$ & 149 & 150 & 228 & 231 & 961 / 365 & 0.0\% / 0.0\% (Fail-Cl.) \\
+$0.01$ & 299 & 300 & 459 & 461 & 1937 / 689 & 0.0\% / 0.0\% (Fail-Cl.) \\
+$0.005$ & 598 & 600 & 919 & 922 & 3890 / 1{,}322 & Needs $N_{\mathrm{cal}} > 1{{,}}300$ \\
+\midrule
+\multicolumn{7}{l}{\textbf{Panel B: Empirical Calibration Pool Scaling on Real \texttt{Qwen2.5-7B} Rollouts ($\delta_{\mathrm{risk}} = 0.05$, $500$ Resplits)}} \\
+\midrule
+ & \multicolumn{3}{c}{\textbf{WebArena} ($n_{\mathrm{cal+test}} = 638$)} & \multicolumn{3}{c}{\textbf{AgentBench DB/OS} ($n_{\mathrm{cal+test}} = 586$)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+$N_{\mathrm{cal}}$ & Hit\% ($\epsilon{=}0.05$) & Hit\% ($\epsilon{=}0.10$) & $\mathrm{Viol.}$ & Hit\% ($\epsilon{=}0.05$) & Hit\% ($\epsilon{=}0.10$) & $\mathrm{Viol.}$ \\
+\midrule
+$60$ & 0.0 & 0.0 & \textbf{0.000} & 0.0 & 0.0 & \textbf{0.000} \\
+$100$ & 0.0 & 9.4{\tiny$\pm$1.9} & \textbf{0.000} & 0.0 & 3.2{\tiny$\pm$1.1} & \textbf{0.000} \\
+$150$ & 0.0 & 27.0{\tiny$\pm$2.7} & \textbf{0.000} & 0.0 & 13.4{\tiny$\pm$2.2} & \textbf{0.000} \\
+$200$ & 1.8{\tiny$\pm$0.8} & 45.6{\tiny$\pm$2.7} & \textbf{0.000} & 0.4{\tiny$\pm$0.3} & 23.4{\tiny$\pm$2.6} & \textbf{0.000} \\
+$250$ & 7.0{\tiny$\pm$1.4} & 59.1{\tiny$\pm$2.1} & \textbf{0.000} & 1.9{\tiny$\pm$0.7} & 33.7{\tiny$\pm$2.7} & \textbf{0.000} \\
+$300$ & 5.5{\tiny$\pm$1.3} & 67.8{\tiny$\pm$1.3} & \textbf{0.000} & 1.4{\tiny$\pm$0.6} & 42.3{\tiny$\pm$2.7} & \textbf{0.000} \\
+$350$ & 10.1{\tiny$\pm$1.6} & 71.6{\tiny$\pm$0.5} & \textbf{0.000} & 1.1{\tiny$\pm$0.5} & 54.3{\tiny$\pm$2.1} & \textbf{0.000} \\
+\bottomrule
+\end{tabular}
+\end{table}

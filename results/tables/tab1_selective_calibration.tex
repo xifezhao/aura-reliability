@@ -1,0 +1,45 @@
+% Auto-generated from experiments/results/read_path/table1_read_path.csv
+\begin{table}[t]
+\caption{Selective risk calibration across $1{,}000$ independent calibration/test resplits at nominal confidence $\delta_{\mathrm{risk}} = 0.05$ on \texttt{Qwen/Qwen2.5-7B-Instruct} (4-bit NF4, $m=5$ consensus rollouts; auto-generated from \texttt{results/read\_path/table1\_read\_path.csv}). For each benchmark ($n_{\mathrm{cal+test}} = 638$ WebArena, $586$ AgentBench, $240$ SWE-bench Lite), we report empirical selective risk $\hat{R}_{\mathrm{sel}} \pm \mathrm{std}$, dual violation rate $\mathrm{Viol.}/\mathrm{V}_{\mathrm{test}}$ (population violation vs.\ finite-test exceedance $\widehat{\mathbb{P}}(\hat{R}_{\mathrm{sel}} > \epsilon_{\mathrm{risk}})$), and overall cache hit rate Hit\% (with gated hit rate in parentheses for our stability-gated policy). Entries satisfying $\mathrm{Viol.} \le 0.05$ for our method are bolded; the bottom summary aggregates compliance across all $12$ benchmark--risk regimes.}
+\label{tab:selective_calibration}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{llccccccccc}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{WebArena} ($n{=}638$)} & \multicolumn{3}{c}{\textbf{AgentBench DB/OS} ($n{=}586$)} & \multicolumn{3}{c}{\textbf{SWE-bench Lite} ($n{=}240$)} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+$\epsilon_{\mathrm{risk}}$ & \textbf{Method} & $\hat{R}_{\mathrm{sel}}\pm\mathrm{sd}$ & $\mathrm{V}/\mathrm{V}_{\mathrm{t}}$ & Hit\% & $\hat{R}_{\mathrm{sel}}\pm\mathrm{sd}$ & $\mathrm{V}/\mathrm{V}_{\mathrm{t}}$ & Hit\% & $\hat{R}_{\mathrm{sel}}\pm\mathrm{sd}$ & $\mathrm{V}/\mathrm{V}_{\mathrm{t}}$ & Hit\% \\
+\midrule
+\multirow{4}{*}{$0.01$}
+ & GPTCache ($\tau_{\mathrm{cos}}{=}0.90$) & 0.082{\tiny$\pm$.014} & 1.00/1.00 & 86.4 & 0.101{\tiny$\pm$.018} & 1.00/1.00 & 77.5 & 0.135{\tiny$\pm$.035} & 1.00/1.00 & 58.4 \\
+ & Uncalibrated Cross-Enc. & 0.093{\tiny$\pm$.016} & 1.00/1.00 & 79.5 & 0.096{\tiny$\pm$.016} & 1.00/1.00 & 81.9 & 0.229{\tiny$\pm$.056} & 1.00/1.00 & 36.2 \\
+ & Unconditional CRC & 0.020{\tiny$\pm$.016} & 1.00/0.79 & 31.4 & 0.028{\tiny$\pm$.025} & 1.00/0.69 & 25.1 & 0.045{\tiny$\pm$.062} & 0.40/0.40 & 10.6 \\
+ & \textbf{Stability-Gated LTT (Ours)} & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 \\
+\midrule
+\multirow{4}{*}{$0.02$}
+ & GPTCache ($\tau_{\mathrm{cos}}{=}0.90$) & 0.082{\tiny$\pm$.014} & 1.00/1.00 & 86.4 & 0.101{\tiny$\pm$.018} & 1.00/1.00 & 77.5 & 0.135{\tiny$\pm$.035} & 1.00/1.00 & 58.4 \\
+ & Uncalibrated Cross-Enc. & 0.093{\tiny$\pm$.016} & 1.00/1.00 & 79.5 & 0.096{\tiny$\pm$.016} & 1.00/1.00 & 81.9 & 0.229{\tiny$\pm$.056} & 1.00/1.00 & 36.2 \\
+ & Unconditional CRC & 0.032{\tiny$\pm$.016} & 1.00/0.79 & 49.4 & 0.045{\tiny$\pm$.020} & 1.00/0.89 & 39.7 & 0.073{\tiny$\pm$.067} & 1.00/0.64 & 15.4 \\
+ & \textbf{Stability-Gated LTT (Ours)} & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 \\
+\midrule
+\multirow{4}{*}{$0.05$}
+ & GPTCache ($\tau_{\mathrm{cos}}{=}0.90$) & 0.082{\tiny$\pm$.014} & 1.00/0.98 & 86.4 & 0.101{\tiny$\pm$.018} & 1.00/0.99 & 77.5 & 0.135{\tiny$\pm$.035} & 1.00/0.99 & 58.4 \\
+ & Uncalibrated Cross-Enc. & 0.093{\tiny$\pm$.016} & 1.00/1.00 & 79.5 & 0.096{\tiny$\pm$.016} & 1.00/1.00 & 81.9 & 0.229{\tiny$\pm$.056} & 1.00/1.00 & 36.2 \\
+ & Unconditional CRC & 0.063{\tiny$\pm$.022} & 1.00/0.62 & 73.2 & 0.074{\tiny$\pm$.022} & 1.00/0.85 & 63.5 & 0.161{\tiny$\pm$.078} & 1.00/0.91 & 27.3 \\
+ & \textbf{Stability-Gated LTT (Ours)} & \textbf{0.011}{\tiny$\pm$.017} & \textbf{0.00}/0.029 & \textbf{12.1}{\tiny(13.2)} & \textbf{0.002}{\tiny$\pm$.012} & \textbf{0.00}/0.030 & \textbf{0.9}{\tiny(1.0)} & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 \\
+\midrule
+\multirow{4}{*}{$0.10$}
+ & GPTCache ($\tau_{\mathrm{cos}}{=}0.90$) & 0.082{\tiny$\pm$.014} & 0.00/0.10 & 86.4 & 0.101{\tiny$\pm$.018} & 1.00/0.52 & 77.5 & 0.135{\tiny$\pm$.035} & 1.00/0.82 & 58.4 \\
+ & Uncalibrated Cross-Enc. & 0.093{\tiny$\pm$.016} & 0.00/0.32 & 79.5 & 0.096{\tiny$\pm$.016} & 0.00/0.41 & 81.9 & 0.229{\tiny$\pm$.056} & 1.00/0.99 & 36.2 \\
+ & Unconditional CRC & 0.082{\tiny$\pm$.015} & 0.00/0.12 & 78.1 & 0.097{\tiny$\pm$.017} & 0.00/0.45 & 82.4 & 0.218{\tiny$\pm$.059} & 1.00/0.97 & 35.7 \\
+ & \textbf{Stability-Gated LTT (Ours)} & \textbf{0.059}{\tiny$\pm$.015} & \textbf{0.00}/0.001 & \textbf{72.5}{\tiny(79.1)} & \textbf{0.058}{\tiny$\pm$.034} & \textbf{0.00}/0.103 & \textbf{55.0}{\tiny(59.4)} & \textbf{0.000}{\tiny$\pm$.000} & \textbf{0.00}/0.000 & 0.0 \\
+\midrule
+\multirow{4}{*}{\shortstack{Pass\\[-1pt]\tiny(12)}}
+ & GPTCache ($\tau_{\mathrm{cos}}{=}0.90$) (1/12) & 0.082 & 0.75/0.77 & 1/4 & 0.101 & 1.00/0.88 & 0/4 & 0.135 & 1.00/0.95 & 0/4 \\
+ & Uncalibrated Cross-Enc. (2/12) & 0.093 & 0.75/0.83 & 1/4 & 0.096 & 0.75/0.85 & 1/4 & 0.229 & 1.00/1.00 & 0/4 \\
+ & Unconditional CRC (2/12) & 0.049 & 0.75/0.58 & 1/4 & 0.061 & 0.75/0.72 & 1/4 & 0.124 & 0.85/0.73 & 0/4 \\
+ & \textbf{Ours (12/12 valid)} & \textbf{0.018} & \textbf{0.00}/0.008 & \textbf{4/4} & \textbf{0.015} & \textbf{0.00}/0.033 & \textbf{4/4} & \textbf{0.000} & \textbf{0.00}/0.000 & \textbf{4/4} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,31 @@
+% Auto-generated from stability_gate_diagnostics.json, gating_ablation.json, and control_plane_latency.json
+\begin{table}[t]
+\caption{Cross-benchmark diagnostic performance (Panel~A) and downstream selective-LTT impact (Panel~B, $\epsilon_{\mathrm{risk}} = 0.10, \delta_{\mathrm{risk}} = 0.05$) of the deployable $24$-feature CPU stability gate $g_{\psi}(q)$ and OOF-calibrated reranker $s_{\theta}$ on held-out $\mathcal{D}_{\mathrm{cal}} \cup \mathcal{D}_{\mathrm{test}}$ splits (auto-generated from \texttt{results/read\_path/stability\_gate\_diagnostics.json}, \texttt{results/ablations/gating\_ablation.json}, and \texttt{results/serving/control\_plane\_latency.json}). $\Delta\mathrm{Unst.}$ denotes the relative reduction in admitted unstable queries compared to ungated routing.}
+\label{tab:gate_diagnostics}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.3pt}
+\begin{tabular}{lcccccccccc}
+\toprule
+\multicolumn{11}{l}{\textbf{Panel A: Held-Out Gate Classification Diagnostics \& Reranker Discrimination ($n_{\mathrm{total}} = 1{,}831$ Unique Tasks)}} \\
+\midrule
+\textbf{Benchmark} & $n_{\mathrm{tr}}/n_{\mathrm{ct}}$ & \textbf{Stab.\%} & \textbf{AUROC} & \textbf{Prec.} & \textbf{Rec.} & \textbf{F1} & \textbf{Adm\%} & $\gamma_{\mathrm{gate}}$ & \textbf{CPU} & \textbf{CE AUC} \\
+\midrule
+WebArena & 160/638 & 93.9\% & 0.754 & 0.971 & 0.950 & 0.960 & 91.8\% & 0.88 & 0.44\,ms & 0.788 \\
+AgentBench (DB/OS) & 147/586 & 93.0\% & 0.772 & 0.969 & 0.963 & 0.966 & 92.5\% & 0.86 & 0.42\,ms & 0.714 \\
+SWE-bench Lite & 60/240 & 89.2\% & 0.676 & 0.932 & 0.967 & 0.950 & 92.5\% & 0.82 & 0.50\,ms & 0.744 \\
+\midrule
+\textbf{Total / Macro-Avg} & \textbf{367/1464} & 92.0\% & \textbf{0.734} & \textbf{0.957} & 0.960 & 0.959 & 92.3\% & -- & \textbf{0.45\,ms} & 0.749 \\
+\midrule
+\multicolumn{11}{l}{\textbf{Panel B: Downstream Stability-Gating Impact on Selective LTT ($\epsilon_{\mathrm{risk}} = 0.10, \delta_{\mathrm{risk}} = 0.05$) \& Control-Plane Share}} \\
+\midrule
+\textbf{Benchmark} & \multicolumn{2}{c}{\textbf{Prec.\ Lift}} & \multicolumn{2}{c}{\textbf{$\Delta$Unst.\ Admitted}} & \multicolumn{2}{c}{\textbf{CP Share}} & \multicolumn{2}{c}{\textbf{Hit\% ($\Delta$ vs.\ Ung.)}} & \multicolumn{2}{c}{\textbf{$\mathrm{V}_{\mathrm{t}}$ (Gated / Ung.)}} \\
+\midrule
+WebArena & \multicolumn{2}{c}{$+3.2$\,pp} & \multicolumn{2}{c}{\textbf{$-52.5\%$}} & \multicolumn{2}{c}{4.7\%} & \multicolumn{2}{c}{\textbf{72.5\%} (-2.1\,pp)} & \multicolumn{2}{c}{\textbf{0.001} / 0.118} \\
+AgentBench (DB/OS) & \multicolumn{2}{c}{$+3.9$\,pp} & \multicolumn{2}{c}{\textbf{$-55.2\%$}} & \multicolumn{2}{c}{4.5\%} & \multicolumn{2}{c}{\textbf{55.0\%} (+16.5\,pp)} & \multicolumn{2}{c}{\textbf{0.103} / 0.081} \\
+SWE-bench Lite & \multicolumn{2}{c}{$+4.1$\,pp} & \multicolumn{2}{c}{\textbf{$-37.6\%$}} & \multicolumn{2}{c}{5.5\%} & \multicolumn{2}{c}{\textbf{0.0\%} (0.0\,pp)} & \multicolumn{2}{c}{\textbf{0.000} / 0.000} \\
+\midrule
+\textbf{Macro-Avg} & \multicolumn{2}{c}{\textbf{$+3.7$\,pp}} & \multicolumn{2}{c}{\textbf{$-48.4\%$}} & \multicolumn{2}{c}{\textbf{4.9\%}} & \multicolumn{2}{c}{\textbf{42.5\% (+4.8\,pp)}} & \multicolumn{2}{c}{\textbf{0.035} / 0.066} \\
+\bottomrule
+\end{tabular}
+\end{table}

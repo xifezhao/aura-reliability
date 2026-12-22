@@ -1,0 +1,33 @@
+% Auto-generated from experiments/results/promotion/real_llm_skill_promotion.json
+\begin{table}[t]
+\caption{End-to-end real-LLM AgentBench SOP promotion stream and closed-loop Holdout CUSUM verification on \texttt{Qwen/Qwen2.5-7B-Instruct} (4-bit NF4, $S_{\max} = 160$ paired DB/OS tasks, mixture betting + e-LOND slow decay, $\alpha_{\mathrm{stat}} = 0.05$, $\Delta_{\mathrm{threshold}} = 0.02$; auto-generated from \texttt{results/promotion/real\_llm\_skill\_promotion.json}). Panel~A reports each arrival's baseline-to-SOP pass rate, dynamic e-LOND level $\alpha_t$, stopped e-value vs.\ barrier ($E_{\tau} / \alpha_t^{-1}$), anytime-valid $\mathrm{LCB}_{\mathrm{promote}}$, stopping time $\tau$, and paired-rollout compute saved via early stopping. Panel~B reports the downstream $80$-task unseen holdout CUSUM check for promoted \texttt{sop\_json\_strict\_fmt} ($\mathrm{LCB}_{\mathrm{promote}} = +0.265, h = 5.0$).}
+\label{tab:real_llm_skills}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{clccccccc}
+\toprule
+\multicolumn{9}{l}{\textbf{Panel A: Sequential 8-SOP Promotion Stream ($160$ Real Paired AgentBench DB/OS Tasks)}} \\
+\midrule
+$t$ & \textbf{Candidate SOP Rule} & \textbf{Truth} & \textbf{Base$\to$SOP} & $\alpha_t$ & $E_{\tau}\,/\,\alpha_t^{-1}$ & $\mathrm{LCB}_{\mathrm{prom}}$ & \textbf{Decision ($\tau$)} & \textbf{Saved} \\
+\midrule
+1 & \texttt{sop\_null\_polite} & Null & 0\%$\to$0.0\% & 0.0288 & 0.5/34.8 & -- & Reject (160) & 0.0\% \\
+2 & \texttt{sop\_json\_strict\_fmt} & \textbf{Benef.} & 0\%$\to$86.9\% & 0.0090 & \textbf{134.0}/110.7 & $+0.265$ & \textbf{Promote (25)} & \textbf{84.4\%} \\
+3 & \texttt{sop\_null\_markdown} & Null & 0\%$\to$0.0\% & 0.0089 & 0.5/111.9 & -- & Reject (160) & 0.0\% \\
+4 & \texttt{sop\_numeric\_exact} & \textbf{Benef.} & 0\%$\to$81.9\% & 0.0054 & \textbf{247.5}/184.9 & $+0.282$ & \textbf{Promote (30)} & \textbf{81.2\%} \\
+5 & \texttt{sop\_null\_verbose} & Null & 0\%$\to$0.0\% & 0.0055 & 0.5/181.7 & -- & Reject (160) & 0.0\% \\
+6 & \texttt{sop\_os\_flag\_strict} & \textbf{Benef.} & 0\%$\to$76.2\% & 0.0040 & \textbf{333.2}/249.0 & $+0.274$ & \textbf{Promote (34)} & \textbf{78.8\%} \\
+7 & \texttt{sop\_null\_yaml} & Null & 0\%$\to$0.0\% & 0.0041 & 0.5/243.3 & -- & Reject (160) & 0.0\% \\
+8 & \texttt{sop\_combined\_best} & \textbf{Benef.} & 0\%$\to$85.6\% & 0.0033 & \textbf{346.4}/305.3 & $+0.330$ & \textbf{Promote (29)} & \textbf{81.9\%} \\
+\midrule
+\multicolumn{9}{l}{\textbf{Stream Summary:} \textbf{4/4 Beneficial Promoted}, \textbf{0/4 False} ($\widehat{\mathrm{FDR}} = \mathbf{0.000}$, Recall $= \mathbf{100\%}$); mean $\bar{\tau} = \mathbf{29.5}$ pairs (\textbf{81.6\%} rollouts saved).} \\
+\midrule
+\multicolumn{9}{l}{\textbf{Panel B: Closed-Loop Unseen Holdout CUSUM Verification (\texttt{sop\_json\_strict\_fmt}, $n_{\mathrm{hold}} = 80$, $h = 5.0$)}} \\
+\midrule
+\multicolumn{2}{l}{\textbf{Holdout Regime}} & \textbf{Anchor $\mathrm{LCB}$} & \textbf{Obs.\ Uplift} & \textbf{Slack $\gamma$} & \textbf{$\max C_r$} & \textbf{Threshold $h$} & \multicolumn{2}{c}{\textbf{Outcome}} \\
+\midrule
+\multicolumn{2}{l}{Stationary Unseen Traffic} & $+0.265$ & $+0.912$ & 0.03 & \textbf{0.47} & 5.0 & \multicolumn{2}{c}{\textbf{0 Alarms (Retained)}} \\
+\multicolumn{2}{l}{Injected \texttt{schema\_v2} Drift} & $+0.265$ & $-0.662$ & 0.03 & \textbf{5.17} & 5.0 & \multicolumn{2}{c}{\textbf{Alarm at Pair \#5 (Quarantined)}} \\
+\bottomrule
+\end{tabular}
+\end{table}

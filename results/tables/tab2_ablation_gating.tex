@@ -1,0 +1,35 @@
+% Auto-generated from gating_ablation.json and stability_gate_diagnostics.json
+\begin{table}[t]
+\caption{Read-path ablation of the sub-millisecond CPU stability gate $g_{\psi}(q)$ and hard invariant slot filtering across all three benchmarks at both $\epsilon_{\mathrm{risk}} = 0.05$ and $\epsilon_{\mathrm{risk}} = 0.10$ ($\delta_{\mathrm{risk}} = 0.05$, $1{,}000$ independent resplits; auto-generated from \texttt{results/ablations/gating\_ablation.csv} and \texttt{results/read\_path/stability\_gate\_diagnostics.json}). Each benchmark header lists the $g_{\psi}$ AUROC, precision, and CPU latency; $\mathrm{V}/\mathrm{V}_{\mathrm{t}}$ reports population violation vs.\ finite-test exceedance.}
+\label{tab:ablation_gating}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{$\epsilon_{\mathrm{risk}} = 0.05$ (Strict)}} & \multicolumn{3}{c}{\textbf{$\epsilon_{\mathrm{risk}} = 0.10$ (Operational)}} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+\textbf{Benchmark (Gate $g_{\psi}$)} & \textbf{Caching Pipeline Variant} & $\hat{R}_{\mathrm{sel}}$ & $\mathrm{V}/\mathrm{V}_{\mathrm{t}}$ & Hit\% & $\hat{R}_{\mathrm{sel}}$ & $\mathrm{V}/\mathrm{V}_{\mathrm{t}}$ & Hit\% \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{WebArena}\\[-1pt]\tiny AUC 0.754, P 97.1\%\\[-1pt]\tiny 0.44\,ms CPU}}
+ & \textbf{Full Stability-Gated LTT (Ours)} & \textbf{0.011} & \textbf{0.000}/0.029 & \textbf{12.1\%} & \textbf{0.059} & \textbf{0.000}/0.001 & \textbf{72.5\%} \\
+ & Ungated LTT ($g_{\psi} \equiv 1$) & 0.013 & 0.001/0.043 & 12.8\% & 0.068 & 0.000/0.118 & 74.6\% \\
+ & w/o Hard Invariant Slot Filter & 0.009 & 0.000/0.038 & 8.9\% & 0.067 & 0.000/0.021 & 87.6\% \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{AgentBench}\\[-1pt]\tiny AUC 0.772, P 96.9\%\\[-1pt]\tiny 0.42\,ms CPU}}
+ & \textbf{Full Stability-Gated LTT (Ours)} & \textbf{0.002} & \textbf{0.000}/0.030 & \textbf{0.9\%} & \textbf{0.058} & \textbf{0.000}/0.103 & \textbf{55.0\%} \\
+ & Ungated LTT ($g_{\psi} \equiv 1$) & 0.002 & 0.000/0.024 & 0.7\% & 0.048 & 0.000/0.081 & 38.4\% \\
+ & w/o Hard Invariant Slot Filter & 0.002 & 0.001/0.028 & 1.0\% & 0.057 & 0.001/0.109 & 55.3\% \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{SWE-bench Lite}\\[-1pt]\tiny AUC 0.676, P 93.2\%\\[-1pt]\tiny 0.50\,ms CPU}}
+ & \textbf{Full Stability-Gated LTT (Ours)} & \textbf{0.000} & \textbf{0.000}/0.000 & \textbf{0.0\%} & \textbf{0.000} & \textbf{0.000}/0.000 & \textbf{0.0\%} \\
+ & Ungated LTT ($g_{\psi} \equiv 1$) & 0.000 & 0.000/0.000 & 0.0\% & 0.000 & 0.000/0.000 & 0.0\% \\
+ & w/o Hard Invariant Slot Filter & 0.000 & 0.000/0.000 & 0.0\% & 0.022 & 0.000/0.051 & 15.0\% \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{Macro-Avg}\\[-1pt]\tiny (3 Benchmarks)}}
+ & \textbf{Full Stability-Gated LTT (Ours)} & \textbf{0.004} & \textbf{0.000}/0.020 & \textbf{4.3\%} & \textbf{0.039} & \textbf{0.000}/0.035 & \textbf{42.5\%} \\
+ & Ungated LTT ($g_{\psi} \equiv 1$) & 0.005 & 0.000/0.022 & 4.5\% & 0.039 & 0.000/0.066 & 37.7\% \\
+ & w/o Hard Invariant Slot Filter & 0.004 & 0.000/0.022 & 3.3\% & 0.049 & 0.000/0.060 & 52.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}

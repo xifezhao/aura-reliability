@@ -1,0 +1,25 @@
+% Auto-generated from experiments/results/ablations/betting_ablation_enriched.csv
+\begin{table}[t]
+\caption{Comparison of fixed versus parameter-free predictable betting schedules across four uplift regimes ($S_{\max} = 400$, $\alpha_{\mathrm{stat}} = 0.05$, $\Delta_{\mathrm{threshold}} = 0.02$, $1{,}000$ replicates; auto-generated from \texttt{results/ablations/betting\_ablation\_enriched.csv}). Median stopping time $\mathrm{Med}(\tau)$ is computed over rejected trials; Avg.\ Power averages across all three non-null regimes ($\Delta \in \{0.06, 0.12, 0.25\}$).}
+\label{tab:ablation_betting}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \textbf{Null ($\Delta{=}0.02$)} & \multicolumn{2}{c}{\textbf{Moderate ($\Delta{=}0.06$)}} & \multicolumn{2}{c}{\textbf{Strong ($\Delta{=}0.12$)}} & \multicolumn{2}{c}{\textbf{Very Strong ($\Delta{=}0.25$)}} & \textbf{Avg.} \\
+\cmidrule(lr){2-2} \cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-9}
+\textbf{Betting Strategy} & Type-I Err. & Power\% & $\mathrm{Med}(\tau)$ & Power\% & $\mathrm{Med}(\tau)$ & Power\% & $\mathrm{Med}(\tau)$ & Power\% \\
+\midrule
+Fixed $\lambda = 0.10$ & 0.005 & 7.7 & 310 & 58.1 & 291 & 100.0 & 140 & 55.3 \\
+Fixed $\lambda = 0.25$ & 0.040 & 19.4 & 168 & 74.5 & 157 & 100.0 & 66 & 64.6 \\
+Fixed $\lambda = 0.50$ & 0.040 & 11.6 & 46 & 42.5 & 71 & 100.0 & 42 & 51.4 \\
+\midrule
+Adaptive Plug-In & 0.026 & 9.5 & 139 & 55.3 & 201 & 100.0 & 63 & 54.9 \\
+Adaptive GRAPA & 0.023 & 10.0 & 88.5 & 55.0 & 180 & 100.0 & 56 & 55.0 \\
+Adaptive ONS (Damped) & 0.018 & 12.2 & 212 & 63.3 & 208 & 100.0 & 75 & 58.5 \\
+5-Point Mixture ($\lambda_k \in [.08,.48]$) & 0.032 & 14.6 & 136.5 & 66.6 & 161.5 & 100.0 & 58 & 60.4 \\
+\textbf{3-Point Mixture (Ours)} & \textbf{0.029} & \textbf{14.9} & \textbf{149} & \textbf{67.7} & \textbf{168} & \textbf{100.0} & \textbf{60} & \textbf{60.9} \\
+\bottomrule
+\end{tabular}
+\end{table}
