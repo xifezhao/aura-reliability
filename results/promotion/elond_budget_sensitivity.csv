@@ -1,0 +1,4 @@
+s_max,n_true_beneficial,elond_slow_fdr_mean,elond_slow_td_mean,elond_slow_recall_pct,elond_quad_fdr_mean,elond_quad_td_mean,elond_quad_recall_pct,oracle_bh_fdr_mean,oracle_bh_td_mean,oracle_bh_recall_pct
+400,400,0.0,15.26,3.815,0.0025,4.92,1.23,0.010854927376237312,236.52,59.13
+1000,400,0.0,198.86,49.715,0.0,128.46,32.115,0.006747685654774324,372.84,93.21
+2000,400,0.00018022698291998446,336.4,84.1,6.825938566552901e-05,297.9,74.475,0.004992476074837942,397.94,99.485

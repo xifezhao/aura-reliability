@@ -1,0 +1,53 @@
+{
+  "config": {
+    "n_trials": 1000,
+    "horizon": 500,
+    "delta_threshold": 0.02,
+    "alpha_stat": 0.05,
+    "p0": 0.5
+  },
+  "checkpoints": [
+    {
+      "horizon_S": 10,
+      "fixed_ttest_pct": 3.9,
+      "beta_binomial_pct": 6.3,
+      "betting_supermartingale_pct": 0.0
+    },
+    {
+      "horizon_S": 50,
+      "fixed_ttest_pct": 17.8,
+      "beta_binomial_pct": 18.9,
+      "betting_supermartingale_pct": 0.5
+    },
+    {
+      "horizon_S": 100,
+      "fixed_ttest_pct": 23.0,
+      "beta_binomial_pct": 23.9,
+      "betting_supermartingale_pct": 1.7000000000000002
+    },
+    {
+      "horizon_S": 200,
+      "fixed_ttest_pct": 28.4,
+      "beta_binomial_pct": 29.4,
+      "betting_supermartingale_pct": 2.1
+    },
+    {
+      "horizon_S": 300,
+      "fixed_ttest_pct": 30.599999999999998,
+      "beta_binomial_pct": 31.7,
+      "betting_supermartingale_pct": 2.5
+    },
+    {
+      "horizon_S": 400,
+      "fixed_ttest_pct": 32.1,
+      "beta_binomial_pct": 33.1,
+      "betting_supermartingale_pct": 2.9000000000000004
+    },
+    {
+      "horizon_S": 500,
+      "fixed_ttest_pct": 33.7,
+      "beta_binomial_pct": 34.699999999999996,
+      "betting_supermartingale_pct": 3.1
+    }
+  ]
+}

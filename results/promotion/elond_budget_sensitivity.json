@@ -1,0 +1,53 @@
+{
+  "config": {
+    "T": 2000,
+    "null_fraction": 0.8,
+    "n_replicates": 50,
+    "budgets": [
+      400,
+      1000,
+      2000
+    ]
+  },
+  "summary": [
+    {
+      "s_max": 400,
+      "n_true_beneficial": 400,
+      "elond_slow_fdr_mean": 0.0,
+      "elond_slow_td_mean": 15.26,
+      "elond_slow_recall_pct": 3.815,
+      "elond_quad_fdr_mean": 0.0025,
+      "elond_quad_td_mean": 4.92,
+      "elond_quad_recall_pct": 1.23,
+      "oracle_bh_fdr_mean": 0.010854927376237312,
+      "oracle_bh_td_mean": 236.52,
+      "oracle_bh_recall_pct": 59.13
+    },
+    {
+      "s_max": 1000,
+      "n_true_beneficial": 400,
+      "elond_slow_fdr_mean": 0.0,
+      "elond_slow_td_mean": 198.86,
+      "elond_slow_recall_pct": 49.715,
+      "elond_quad_fdr_mean": 0.0,
+      "elond_quad_td_mean": 128.46,
+      "elond_quad_recall_pct": 32.115,
+      "oracle_bh_fdr_mean": 0.006747685654774324,
+      "oracle_bh_td_mean": 372.84,
+      "oracle_bh_recall_pct": 93.21
+    },
+    {
+      "s_max": 2000,
+      "n_true_beneficial": 400,
+      "elond_slow_fdr_mean": 0.00018022698291998446,
+      "elond_slow_td_mean": 336.4,
+      "elond_slow_recall_pct": 84.1,
+      "elond_quad_fdr_mean": 6.825938566552901e-05,
+      "elond_quad_td_mean": 297.9,
+      "elond_quad_recall_pct": 74.475,
+      "oracle_bh_fdr_mean": 0.004992476074837942,
+      "oracle_bh_td_mean": 397.94,
+      "oracle_bh_recall_pct": 99.485
+    }
+  ]
+}

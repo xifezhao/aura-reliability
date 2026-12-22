@@ -1,0 +1,29 @@
+{
+  "alarm_threshold_h": 25.59000065922737,
+  "target_arl0": 5000,
+  "promoted_count": 358,
+  "lcb_anchored": {
+    "stationary_false_alarm_rate_pct": 0.0,
+    "detection_delay": {
+      "mean": 276.1845238095238,
+      "std": 79.86865264433216,
+      "median": 279.0,
+      "p95": 390.0,
+      "ci95": 12.07752064677956,
+      "n": 168
+    },
+    "detection_rate": 0.4692737430167598
+  },
+  "mean_anchored": {
+    "stationary_false_alarm_rate_pct": 60.33519553072626,
+    "detection_delay": {
+      "mean": 132.24022346368716,
+      "std": 53.079121238341145,
+      "median": 122.0,
+      "p95": 225.29999999999995,
+      "ci95": 5.4984247050509,
+      "n": 358
+    },
+    "detection_rate": 1.0
+  }
+}
