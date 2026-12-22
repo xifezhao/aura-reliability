@@ -1,0 +1,19 @@
+benchmark,epsilon_risk,variant,r_sel_mean,viol_rate,viol_rate_test,overall_hit_pct
+webarena,0.05,Full Stability-Gated LTT,0.011193402166147087,0.0,0.029,12.086274509803921
+webarena,0.05,Ungated LTT (g_psi=1),0.012642661588771063,0.001,0.043,12.818039215686275
+webarena,0.05,No Hard Invariants,0.009005864741332945,0.0,0.038,8.86862745098039
+webarena,0.1,Full Stability-Gated LTT,0.05894239708819845,0.0,0.001,72.54078431372547
+webarena,0.1,Ungated LTT (g_psi=1),0.06792068607585323,0.0,0.118,74.61568627450981
+webarena,0.1,No Hard Invariants,0.06748529451145009,0.0,0.021,87.63843137254904
+agentbench,0.05,Full Stability-Gated LTT,0.002076234521898409,0.0,0.03,0.947008547008547
+agentbench,0.05,Ungated LTT (g_psi=1),0.0019578664000790107,0.0,0.024,0.6589743589743591
+agentbench,0.05,No Hard Invariants,0.002026296145063621,0.001,0.028,1.0457264957264958
+agentbench,0.1,Full Stability-Gated LTT,0.05783314951844922,0.0,0.103,54.97094017094016
+agentbench,0.1,Ungated LTT (g_psi=1),0.04764020483413321,0.0,0.081,38.43076923076922
+agentbench,0.1,No Hard Invariants,0.05748724124826536,0.001,0.109,55.28418803418804
+swebench_lite,0.05,Full Stability-Gated LTT,0.0,0.0,0.0,0.0
+swebench_lite,0.05,Ungated LTT (g_psi=1),0.0,0.0,0.0,0.0
+swebench_lite,0.05,No Hard Invariants,0.0,0.0,0.0,0.0
+swebench_lite,0.1,Full Stability-Gated LTT,0.0,0.0,0.0,0.0
+swebench_lite,0.1,Ungated LTT (g_psi=1),0.0,0.0,0.0,0.0
+swebench_lite,0.1,No Hard Invariants,0.021827572289184017,0.0,0.051,14.958333333333334

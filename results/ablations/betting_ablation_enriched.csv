@@ -1,0 +1,9 @@
+strategy,null_type1_err,moderate_power_pct,moderate_med_tau,strong_power_pct,strong_med_tau,very_strong_power_pct,very_strong_med_tau,avg_alt_power_pct
+fixed_0.10,0.005,7.7,310.0,58.1,291.0,100.0,140.0,55.26666666666667
+fixed_0.25,0.04,19.4,168.0,74.5,157.0,100.0,66.0,64.63333333333334
+fixed_0.50,0.04,11.6,46.0,42.5,71.0,100.0,42.0,51.36666666666667
+adaptive_plugin,0.026,9.5,139.0,55.3,201.0,100.0,63.0,54.93333333333334
+adaptive_grapa,0.023,10.0,88.5,55.0,180.0,100.0,56.0,55.0
+adaptive_ons,0.018,12.2,212.0,63.3,208.0,100.0,75.0,58.5
+adaptive_mixture_5pt,0.032,14.6,136.5,66.6,161.5,100.0,58.0,60.4
+adaptive_mixture,0.029,14.9,149.0,67.7,168.0,100.0,60.0,60.86666666666667

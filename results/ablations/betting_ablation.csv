@@ -1,0 +1,7 @@
+strategy,null_type1_err,moderate_power_pct,moderate_med_tau,strong_power_pct,strong_med_tau
+fixed_0.10,0.005,7.7,310.0,58.099999999999994,291.0
+fixed_0.25,0.04,19.400000000000002,168.0,74.5,157.0
+fixed_0.50,0.04,11.600000000000001,46.0,42.5,71.0
+adaptive_plugin,0.026,9.5,139.0,55.300000000000004,201.0
+adaptive_ons,0.018,12.2,212.0,63.3,208.0
+adaptive_mixture,0.029,14.899999999999999,149.0,67.7,168.0

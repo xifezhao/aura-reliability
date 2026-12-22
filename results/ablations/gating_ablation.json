@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "benchmark": "webarena",
+      "epsilon_risk": 0.05,
+      "variant": "Full Stability-Gated LTT",
+      "r_sel_mean": 0.011193402166147087,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.029,
+      "overall_hit_pct": 12.086274509803921
+    },
+    {
+      "benchmark": "webarena",
+      "epsilon_risk": 0.05,
+      "variant": "Ungated LTT (g_psi=1)",
+      "r_sel_mean": 0.012642661588771063,
+      "viol_rate": 0.001,
+      "viol_rate_test": 0.043,
+      "overall_hit_pct": 12.818039215686275
+    },
+    {
+      "benchmark": "webarena",
+      "epsilon_risk": 0.05,
+      "variant": "No Hard Invariants",
+      "r_sel_mean": 0.009005864741332945,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.038,
+      "overall_hit_pct": 8.86862745098039
+    },
+    {
+      "benchmark": "webarena",
+      "epsilon_risk": 0.1,
+      "variant": "Full Stability-Gated LTT",
+      "r_sel_mean": 0.05894239708819845,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.001,
+      "overall_hit_pct": 72.54078431372547
+    },
+    {
+      "benchmark": "webarena",
+      "epsilon_risk": 0.1,
+      "variant": "Ungated LTT (g_psi=1)",
+      "r_sel_mean": 0.06792068607585323,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.118,
+      "overall_hit_pct": 74.61568627450981
+    },
+    {
+      "benchmark": "webarena",
+      "epsilon_risk": 0.1,
+      "variant": "No Hard Invariants",
+      "r_sel_mean": 0.06748529451145009,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.021,
+      "overall_hit_pct": 87.63843137254904
+    },
+    {
+      "benchmark": "agentbench",
+      "epsilon_risk": 0.05,
+      "variant": "Full Stability-Gated LTT",
+      "r_sel_mean": 0.002076234521898409,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.03,
+      "overall_hit_pct": 0.947008547008547
+    },
+    {
+      "benchmark": "agentbench",
+      "epsilon_risk": 0.05,
+      "variant": "Ungated LTT (g_psi=1)",
+      "r_sel_mean": 0.0019578664000790107,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.024,
+      "overall_hit_pct": 0.6589743589743591
+    },
+    {
+      "benchmark": "agentbench",
+      "epsilon_risk": 0.05,
+      "variant": "No Hard Invariants",
+      "r_sel_mean": 0.002026296145063621,
+      "viol_rate": 0.001,
+      "viol_rate_test": 0.028,
+      "overall_hit_pct": 1.0457264957264958
+    },
+    {
+      "benchmark": "agentbench",
+      "epsilon_risk": 0.1,
+      "variant": "Full Stability-Gated LTT",
+      "r_sel_mean": 0.05783314951844922,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.103,
+      "overall_hit_pct": 54.97094017094016
+    },
+    {
+      "benchmark": "agentbench",
+      "epsilon_risk": 0.1,
+      "variant": "Ungated LTT (g_psi=1)",
+      "r_sel_mean": 0.04764020483413321,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.081,
+      "overall_hit_pct": 38.43076923076922
+    },
+    {
+      "benchmark": "agentbench",
+      "epsilon_risk": 0.1,
+      "variant": "No Hard Invariants",
+      "r_sel_mean": 0.05748724124826536,
+      "viol_rate": 0.001,
+      "viol_rate_test": 0.109,
+      "overall_hit_pct": 55.28418803418804
+    },
+    {
+      "benchmark": "swebench_lite",
+      "epsilon_risk": 0.05,
+      "variant": "Full Stability-Gated LTT",
+      "r_sel_mean": 0.0,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.0,
+      "overall_hit_pct": 0.0
+    },
+    {
+      "benchmark": "swebench_lite",
+      "epsilon_risk": 0.05,
+      "variant": "Ungated LTT (g_psi=1)",
+      "r_sel_mean": 0.0,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.0,
+      "overall_hit_pct": 0.0
+    },
+    {
+      "benchmark": "swebench_lite",
+      "epsilon_risk": 0.05,
+      "variant": "No Hard Invariants",
+      "r_sel_mean": 0.0,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.0,
+      "overall_hit_pct": 0.0
+    },
+    {
+      "benchmark": "swebench_lite",
+      "epsilon_risk": 0.1,
+      "variant": "Full Stability-Gated LTT",
+      "r_sel_mean": 0.0,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.0,
+      "overall_hit_pct": 0.0
+    },
+    {
+      "benchmark": "swebench_lite",
+      "epsilon_risk": 0.1,
+      "variant": "Ungated LTT (g_psi=1)",
+      "r_sel_mean": 0.0,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.0,
+      "overall_hit_pct": 0.0
+    },
+    {
+      "benchmark": "swebench_lite",
+      "epsilon_risk": 0.1,
+      "variant": "No Hard Invariants",
+      "r_sel_mean": 0.021827572289184017,
+      "viol_rate": 0.0,
+      "viol_rate_test": 0.051,
+      "overall_hit_pct": 14.958333333333334
+    }
+  ]
+}
