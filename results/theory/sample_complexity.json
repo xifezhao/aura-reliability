@@ -1,0 +1,40 @@
+{
+  "table4_rows": [
+    {
+      "epsilon_risk": 0.05,
+      "exact_d005": 59,
+      "closed_d005": 60,
+      "exact_d001": 90,
+      "closed_d001": 93
+    },
+    {
+      "epsilon_risk": 0.02,
+      "exact_d005": 149,
+      "closed_d005": 150,
+      "exact_d001": 228,
+      "closed_d001": 231
+    },
+    {
+      "epsilon_risk": 0.01,
+      "exact_d005": 299,
+      "closed_d005": 300,
+      "exact_d001": 459,
+      "closed_d001": 461
+    },
+    {
+      "epsilon_risk": 0.005,
+      "exact_d005": 598,
+      "closed_d005": 600,
+      "exact_d001": 919,
+      "closed_d001": 922
+    }
+  ],
+  "prop_b2_example": {
+    "epsilon_risk": 0.01,
+    "delta_risk": 0.05,
+    "n_req": 299,
+    "p_hit": 0.35,
+    "eta": 0.05,
+    "N_min": 985
+  }
+}
